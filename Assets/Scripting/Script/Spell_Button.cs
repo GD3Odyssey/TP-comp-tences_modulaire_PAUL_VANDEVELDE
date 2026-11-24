@@ -24,7 +24,7 @@ public class Spell_Button : MonoBehaviour
         PlayerPrefab = GameObject.FindGameObjectWithTag("Tag_Player");
         spellData = spell;
         spellNameText.text = spellData._spellName;
-        spellDescriptionText.text = spellData._spellDescription;
+        spellDescriptionText.text = spellData._spellDescription + "\n" + "Cooldown: " + spellData._spellCooldown + "s" + "\n" + "Damage: " + spellData._spellDamage;
         spellCooldown = spellData._spellCooldown;
         IconImage.sprite = spellData._spellIcon;
     }

@@ -12,8 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f98ae625067b72b4eb30a0c0a07a5507, type: 3}
   m_Name: Arbre_Pro
   m_EditorClassIdentifier: Assembly-CSharp::Data_Spell
-  _spellName: Arbre
-  _spellDescription: Arbre gougagouba
+  _spellName: Orbe
+  _spellDescription: (lore)
   _spellIcon: {fileID: 21300000, guid: 6f5c383e2ded0964abd848d9fc805aa1, type: 3}
   _spellDamage: 8
   _spellCooldown: 3

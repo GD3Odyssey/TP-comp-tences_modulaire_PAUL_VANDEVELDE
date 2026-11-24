@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Feu_Pro
   m_EditorClassIdentifier: Assembly-CSharp::Data_Spell
   _spellName: Feu
-  _spellDescription: Feu de caca une arme leg
+  _spellDescription: (lore)
   _spellIcon: {fileID: 21300000, guid: e6662b1506d300640a4172a2a1866960, type: 3}
   _spellDamage: 5
   _spellCooldown: 2
