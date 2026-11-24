@@ -67,5 +67,5 @@
         "*.sln": "*.csproj",
         "*.slnx": "*.csproj"
     },
-    "dotnet.defaultSolution": "TP-compétences_modulaire_PAUL_VANDEVELDE.slnx"
+    "dotnet.defaultSolution": "TP-comp-tences_modulaire_PAUL_VANDEVELDE.slnx"
 }

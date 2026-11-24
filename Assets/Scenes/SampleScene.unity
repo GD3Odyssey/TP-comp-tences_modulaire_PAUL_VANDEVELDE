@@ -136,6 +136,81 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fbbb716f217ff4784b9736edda0ef7c0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+--- !u!1 &54804549
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 54804550}
+  - component: {fileID: 54804552}
+  - component: {fileID: 54804551}
+  m_Layer: 5
+  m_Name: Boss PV Bar
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &54804550
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 54804549}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 805831959}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: 450}
+  m_SizeDelta: {x: 500, y: 100}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &54804551
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 54804549}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 0, b: 0, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 21300000, guid: 6f5c383e2ded0964abd848d9fc805aa1, type: 3}
+  m_Type: 3
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 0
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &54804552
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 54804549}
+  m_CullTransparentMesh: 1
 --- !u!1 &79342490
 GameObject:
   m_ObjectHideFlags: 0
@@ -363,7 +438,7 @@ GameObject:
   - component: {fileID: 360375357}
   m_Layer: 0
   m_Name: Tire
-  m_TagString: Untagged
+  m_TagString: Tag_TirePos
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -377,7 +452,7 @@ Transform:
   m_GameObject: {fileID: 360375356}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 1.15, z: 0.91}
+  m_LocalPosition: {x: 0, y: 1.15, z: 7.17}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -570,6 +645,15 @@ PrefabInstance:
       propertyPath: m_Controller
       value: 
       objectReference: {fileID: 9100000, guid: 3379d4c5cc19e44f29288694a4cea188, type: 2}
+    - target: {fileID: 5866666021909216657, guid: c0b305e8d70ca420fa17a04f11bb18e6, type: 3}
+      propertyPath: m_WarningMessage
+      value: "\nBinding warning: Some generic clip(s) animate transforms that are
+        already bound by a Humanoid avatar. These transforms can only be changed
+        by Humanoid clips.\n\tTransform 'hips'\n\tTransform 'lowerarm.r'\n\tTransform
+        'upperarm.l'\n\tTransform 'chest'\n\tTransform 'lowerarm.l'\n\tTransform
+        'lowerleg.r'\n\tTransform 'lowerleg.l'\n\tTransform 'upperleg.l'\n\tTransform
+        'head'\n\tTransform 'foot.r'\n\tand more ...\n\tFrom animation clip 'Hit_A'"
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects:
@@ -583,6 +667,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: c0b305e8d70ca420fa17a04f11bb18e6, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1393612307}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: c0b305e8d70ca420fa17a04f11bb18e6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1393612311}
   m_SourcePrefab: {fileID: 100100000, guid: c0b305e8d70ca420fa17a04f11bb18e6, type: 3}
 --- !u!1001 &785440399
 PrefabInstance:
@@ -783,6 +870,7 @@ RectTransform:
   m_Children:
   - {fileID: 1598171547}
   - {fileID: 1334453506}
+  - {fileID: 54804550}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -976,6 +1064,26 @@ Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: c0b305e8d70ca420fa17a04f11bb18e6, type: 3}
   m_PrefabInstance: {fileID: 683699572}
   m_PrefabAsset: {fileID: 0}
+--- !u!95 &1393612310 stripped
+Animator:
+  m_CorrespondingSourceObject: {fileID: 5866666021909216657, guid: c0b305e8d70ca420fa17a04f11bb18e6, type: 3}
+  m_PrefabInstance: {fileID: 683699572}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1393612311
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1393612301}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 47804e32bfe988b4aa4674b47c24fa60, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PV_Boss
+  healthBarImage: {fileID: 54804551}
+  bossAnimator: {fileID: 1393612310}
+  maxPV: 50
 --- !u!1 &1598171546
 GameObject:
   m_ObjectHideFlags: 0

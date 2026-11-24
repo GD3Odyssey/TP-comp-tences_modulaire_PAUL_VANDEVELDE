@@ -14,7 +14,7 @@ public class Spell_Button : MonoBehaviour
     [SerializeField] private Image spellCooldownImage;
     [SerializeField] private Image IconImage;
     [SerializeField] private GameObject PlayerPrefab;
-    
+    [SerializeField] private GameObject TirePos;
 
     bool isOnCooldown = false;
 
@@ -22,6 +22,7 @@ public class Spell_Button : MonoBehaviour
     public void Initialize(Data_Spell spell)
     {
         PlayerPrefab = GameObject.FindGameObjectWithTag("Tag_Player");
+        TirePos = GameObject.FindGameObjectWithTag("Tag_TirePos");
         spellData = spell;
         spellNameText.text = spellData._spellName;
         spellDescriptionText.text = spellData._spellDescription + "\n" + "Cooldown: " + spellData._spellCooldown + "s" + "\n" + "Damage: " + spellData._spellDamage;
@@ -49,8 +50,13 @@ public class Spell_Button : MonoBehaviour
 
     public void CastSpell()
     {
-        GameObject projectile = Instantiate(spellData._ProjectilePrefab, PlayerPrefab.transform.position, PlayerPrefab.transform.rotation);
+        PlayerPrefab.GetComponent<Animator>().SetTrigger("Attack1H");
+
+        GameObject projectile = Instantiate(spellData._ProjectilePrefab, TirePos.transform.position, Quaternion.identity);
+        
         projectile.GetComponent<Bullet>().spellImpactPrefab = spellData._SpellImpactPrefab;
+        projectile.GetComponent<Bullet>().damage = spellData._spellDamage;
+        
         Vector3 directionRegard = PlayerPrefab.transform.forward;
         float distanceTotale = spellData._projectileSpeed * spellData._spellLifetime;
         Vector3 targetPosition = projectile.transform.position + (directionRegard * distanceTotale);

@@ -153,3 +153,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5c20582f3aca94444ab1c4c367a95a98, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Bullet
+  spellImpactPrefab: {fileID: 0}
+  damage: 0

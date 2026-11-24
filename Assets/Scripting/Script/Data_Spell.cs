@@ -19,6 +19,5 @@ public class Data_Spell : ScriptableObject
     
     [Header("Style")]
     public GameObject _SpellImpactPrefab;
-    public Animator _AnimationTrigger;
 
 }

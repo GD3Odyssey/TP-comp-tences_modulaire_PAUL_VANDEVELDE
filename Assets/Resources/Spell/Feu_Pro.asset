@@ -14,11 +14,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Data_Spell
   _spellName: Feu
   _spellDescription: (lore)
-  _spellIcon: {fileID: 21300000, guid: e6662b1506d300640a4172a2a1866960, type: 3}
+  _spellIcon: {fileID: -1464920414, guid: 68fd1d3b7caed8847a021de11df64a95, type: 3}
   _spellDamage: 5
   _spellCooldown: 2
   _spellLifetime: 3
   _ProjectilePrefab: {fileID: 7063496483336903210, guid: 9dc61f3e95bb5344c9843bd93897e45a, type: 3}
   _projectileSpeed: 15
   _SpellImpactPrefab: {fileID: 7275548786892498063, guid: 5bc9a0bf98f67d240a936bf476ba2082, type: 3}
-  _AnimationTrigger: {fileID: 0}

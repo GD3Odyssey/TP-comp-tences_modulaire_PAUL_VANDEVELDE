@@ -14,11 +14,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Data_Spell
   _spellName: Orbe
   _spellDescription: (lore)
-  _spellIcon: {fileID: 21300000, guid: 6f5c383e2ded0964abd848d9fc805aa1, type: 3}
+  _spellIcon: {fileID: 1769292881, guid: 68fd1d3b7caed8847a021de11df64a95, type: 3}
   _spellDamage: 8
   _spellCooldown: 3
   _spellLifetime: 3
   _ProjectilePrefab: {fileID: 7063496483336903210, guid: 9dc61f3e95bb5344c9843bd93897e45a, type: 3}
   _projectileSpeed: 8
   _SpellImpactPrefab: {fileID: 362261158077530393, guid: 20fda529c996a334da7fd65b48ea40df, type: 3}
-  _AnimationTrigger: {fileID: 0}

@@ -6,6 +6,7 @@ TagManager:
   tags:
   - Tag_Player
   - Tag_Ennemi
+  - Tag_TirePos
   layers:
   - Default
   - TransparentFX
