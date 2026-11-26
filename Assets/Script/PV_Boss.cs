@@ -7,6 +7,7 @@ public class PV_Boss : MonoBehaviour
     [SerializeField] private Image healthBarImage;
     [SerializeField] private Animator bossAnimator;
     [SerializeField] private float maxPV = 100f;
+    [SerializeField] private float waitRevave = 5;
     private float currentPV;
 
     private void Start()
@@ -45,7 +46,7 @@ public class PV_Boss : MonoBehaviour
 
     IEnumerator Rivave()
     {
-        yield return new WaitForSeconds(5f);
+        yield return new WaitForSeconds(waitRevave);
         currentPV = maxPV;
         bossAnimator.SetBool("Die", false);
         UpdateHealthBar();
