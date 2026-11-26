@@ -193,8 +193,8 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 6f5c383e2ded0964abd848d9fc805aa1, type: 3}
-  m_Type: 3
+  m_Sprite: {fileID: 10905, guid: 0000000000000000f000000000000000, type: 0}
+  m_Type: 1
   m_PreserveAspect: 0
   m_FillCenter: 1
   m_FillMethod: 0
@@ -1084,6 +1084,7 @@ MonoBehaviour:
   healthBarImage: {fileID: 54804551}
   bossAnimator: {fileID: 1393612310}
   maxPV: 50
+  waitRevave: 5
 --- !u!1 &1598171546
 GameObject:
   m_ObjectHideFlags: 0
